@@ -1,6 +1,9 @@
 #!/bin/bash
+last=""
 apply() {
   on=$(cat /sys/class/power_supply/{AC,ADP,ACAD}*/online 2>/dev/null | head -1)
+  [ "$on" = "$last" ] && return
+  last=$on
   [ "$on" = 1 ] && hz=144 || hz=60
   powerprofilesctl set $([ "$on" = 1 ] && echo balanced || echo power-saver)
   pkill -RTMIN+8 waybar

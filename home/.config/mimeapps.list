@@ -31,7 +31,10 @@ application/x-tar=xarchiver.desktop
 application/gzip=xarchiver.desktop
 application/x-xz=xarchiver.desktop
 application/zstd=xarchiver.desktop
+x-scheme-handler/kuro=kuro-handler.desktop
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=onlyoffice-desktopeditors.desktop
 
 [Added Associations]
 text/x-lua=kitty.desktop;org.kde.kate.desktop;
 video/mp4=brave-browser.desktop;
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=com.microsoft.VSCode.desktop;org.kde.kwrite.desktop;org.kde.kate.desktop;onlyoffice-desktopeditors.desktop;

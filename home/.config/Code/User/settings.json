@@ -28,5 +28,6 @@
     "list.hoverBackground": "#0d0d0d",
     "list.activeSelectionBackground": "#1a1a1a"
   },
-  "java.import.gradle.enabled": false
+  "java.import.gradle.enabled": false,
+  "files.autoSave": "onFocusChange"
 }

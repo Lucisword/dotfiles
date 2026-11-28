@@ -16,12 +16,15 @@ dunst
 efibootmgr
 fastfetch
 firefox
+firejail
+firetools
 git
 github-cli
 grim
 grub
 gst-plugin-pipewire
 gtk4
+guvcview
 htop
 hypridle
 hyprland
@@ -88,6 +91,7 @@ swappy
 thunar
 thunar-archive-plugin
 tlp
+torbrowser-launcher
 ttf-dejavu
 ttf-jetbrains-mono-nerd
 ttf-nerd-fonts-symbols

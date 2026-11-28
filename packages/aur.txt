@@ -1,7 +1,9 @@
 brave-bin
 google-chrome
 mongodb-bin
+mongodb-tools
 mongosh-bin
+onlyoffice-bin
 spotify-adblock-git
 visual-studio-code-bin
 yay
