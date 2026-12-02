@@ -3,8 +3,8 @@ google-chrome
 mongodb-bin
 mongodb-tools
 mongosh-bin
+neo4j-desktop
 onlyoffice-bin
 spotify-adblock-git
 visual-studio-code-bin
 yay
-yay-debug

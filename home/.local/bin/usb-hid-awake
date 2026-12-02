@@ -1,0 +1,7 @@
+#!/bin/bash
+for d in /sys/bus/usb/devices/*; do
+  [ -f "$d/power/control" ] || continue
+  for i in "$d":*/bInterfaceClass; do
+    [ -f "$i" ] && [ "$(cat "$i")" = 03 ] && echo on > "$d/power/control"
+  done
+done

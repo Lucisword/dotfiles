@@ -90,7 +90,6 @@ sudo
 swappy
 thunar
 thunar-archive-plugin
-tlp
 torbrowser-launcher
 ttf-dejavu
 ttf-jetbrains-mono-nerd

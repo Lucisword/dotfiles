@@ -5,6 +5,7 @@ After=multi-user.target
 [Service]
 Type=oneshot
 ExecStart=/usr/bin/powertop --auto-tune
+ExecStartPost=/home/lucifer/.local/bin/usb-hid-awake
 
 [Install]
 WantedBy=multi-user.target
